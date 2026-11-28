@@ -2,4 +2,4 @@
 
 Public images for the Nonaat store (nonaat.com).
 
-Photos: Freepik.
+Duck photos: Freepik. Product images in `products/` are illustrative previews, not photos of the final products.
